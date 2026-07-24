@@ -1,0 +1,26 @@
+# Dependencias del proyecto. 
+# con Python 3.12.3, sobre las que se generaron las cifras del informe.
+# El notebook detecta la GPU automaticamente y funciona tambien en Google Colab.
+
+numpy==2.4.6
+pandas==3.0.5
+scikit-learn==1.9.0
+scipy==1.18.0
+matplotlib>=3.7
+seaborn>=0.13
+
+# torch: en el H200 se uso el build para CUDA 12.4. En Colab, instalar el build
+# que corresponda al driver del entorno (normalmente el de la rueda por defecto).
+torch==2.6.0
+
+xgboost==3.3.0
+lightgbm==4.7.0
+
+shap==0.52.0
+lime>=0.2.0.1
+dice-ml>=0.11
+
+# TabPFN requiere Python 3.10+ y aceptar la licencia en priorlabs.ai la primera vez,
+# ademas de la variable de entorno TABPFN_TOKEN para descargar los pesos.
+# El checkpoint por defecto de la version 8 admite hasta 100000 filas de contexto.
+tabpfn==8.1.0
